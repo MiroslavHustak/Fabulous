@@ -6,6 +6,10 @@
     <WindowsAppSdkUndockedRegFreeWinRTInitialize>false</WindowsAppSdkUndockedRegFreeWinRTInitialize>
     <TargetFrameworks>net11.0-android</TargetFrameworks>
     <!-- <UseMonoRuntime>true</UseMonoRuntime> -->
+    <!-- <RunAOTCompilation>true</RunAOTCompilation> -->
+    <!-- <UseInterpreter>true</UseInterpreter> -->
+    <!-- <EnableLLVM>true</EnableLLVM> -->
+    <AndroidEnableProfiledAot>true</AndroidEnableProfiledAot>
     <TargetFrameworks Condition="'$(FabulousAndroidOnly)' == 'true'">net11.0-android</TargetFrameworks>
     <TargetFrameworks Condition="'$(FabulousIosOnly)' == 'true'">net10.0-ios</TargetFrameworks>
     <TargetFrameworks Condition="'$(FabulousMacCatalystOnly)' == 'true'">net10.0-maccatalyst</TargetFrameworks>
